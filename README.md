@@ -2,7 +2,7 @@
 
 让因使用额度耗尽而中断的 Codex 任务，在额度恢复后回到原会话继续执行。适用于 Windows 11 x64 和官方 Codex 桌面客户端。
 
-**[下载 Windows 单文件版](https://github.com/zhudaii/codex-auto-resume/releases/latest/download/CodexAutoResume.exe)** · [版本与校验值](https://github.com/zhudaii/codex-auto-resume/releases/tag/v1.3.1) · [验证报告](docs/VERIFICATION.md) · [实现与边界](docs/ARCHITECTURE.md)
+**[下载 Windows 单文件版](https://github.com/zhudaii/codex-auto-resume/releases/latest/download/CodexAutoResume.exe)** · [版本与校验值](https://github.com/zhudaii/codex-auto-resume/releases/tag/v1.3.1) · [验证报告](docs/VERIFICATION.md) · [实现与边界](docs/ARCHITECTURE.md) · [MIT 许可证](LICENSE)
 
 ![晨光主题下的会话监控和两种额度，图中为隔离演示数据](assets/status-1.3.1.png)
 
