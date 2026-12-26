@@ -1,0 +1,38 @@
+# Local builds and test fixtures
+/artifacts/
+/output/
+**/bin/
+**/obj/
+*.exe
+*.dll
+*.pdb
+*.zip
+**/__pycache__/
+*.py[cod]
+.venv/
+.dotnet/
+
+# Local settings, credentials and session state
+.env
+.env.*
+.codex/
+codex-home/
+daemon-data/
+logs/
+*.log
+*.jsonl
+*.jsonl.zst
+*.sqlite*
+auth.json
+state.json
+settings.json
+theme.txt
+
+# Editor and operating system files
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+.DS_Store
+Thumbs.db
