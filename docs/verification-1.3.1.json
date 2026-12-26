@@ -1,0 +1,24 @@
+{
+  "all_passed": true,
+  "baseline_sha256": "41D0DEAB3CF1B21A245E2741623F915FF4BFFAED659693B737D396BB0922C2D1",
+  "checks": {
+    "approval": 19,
+    "both": 51,
+    "crash": 13,
+    "delete": 17,
+    "desktop": 25,
+    "five": 51,
+    "guards": 13,
+    "interrupt": 18,
+    "lock": 21,
+    "negative": 14,
+    "safety": 37,
+    "scope": 12,
+    "self_test": 77,
+    "ui": 34,
+    "upgrade": 14,
+    "week": 51
+  },
+  "sha256": "CB0C45A1494FCD78484BC5DB2856B49D227A469C946D1DC18BED53D49AE6614F",
+  "total": 467
+}
